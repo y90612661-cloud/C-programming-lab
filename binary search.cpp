@@ -31,6 +31,7 @@ while(st<=e){
 	mid=(st+e)/2;
 	if(arr[mid]==s){
 		flag=1;
+		p=(mid+1);
 		break;}
 	else if(arr[mid]>s){
 	e=mid-1;}
@@ -38,7 +39,7 @@ while(st<=e){
 	st=mid+1;}
 }
 if(flag==1){
-	printf("\n the number searched is present");}
+	printf("\n the number searched is present at postion: %d",p);}
 else
      printf("\n the number searchedn is not present");
 }
